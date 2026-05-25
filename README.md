@@ -32,7 +32,7 @@ Um jogo clássico de Batalha Naval multiplayer online, moderno e dinâmico, cons
 
 1. **Clone o repositório**
    ```bash
-   git clone https://github.com/seu-usuario/batalha-naval.git
+   git clone https://github.com/EsdrasAslc/batalha-naval.git
    cd batalha-naval
    ```
 
